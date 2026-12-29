@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.raw.npz
+*.jsonl
+/scores.json
+.DS_Store

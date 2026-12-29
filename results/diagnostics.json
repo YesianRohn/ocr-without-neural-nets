@@ -1,0 +1,65 @@
+{
+  "icdar_series": {
+    "iou_gt": 0.5,
+    "all": {
+      "images": 2893,
+      "labels": 193914,
+      "proposals": 107857,
+      "correct_text_and_location": 37574,
+      "multi_region_images": 2767,
+      "multi_region_single_output": 119,
+      "location_matches": 72101
+    },
+    "per_subset": {
+      "icdar2013": {
+        "images": 233,
+        "labels": 1095,
+        "proposals": 1191,
+        "correct_text_and_location": 378,
+        "multi_region_images": 201,
+        "multi_region_single_output": 16,
+        "location_matches": 563
+      },
+      "icdar2015": {
+        "images": 500,
+        "labels": 2077,
+        "proposals": 1715,
+        "correct_text_and_location": 116,
+        "multi_region_images": 412,
+        "multi_region_single_output": 63,
+        "location_matches": 372
+      },
+      "sroie": {
+        "images": 360,
+        "labels": 19341,
+        "proposals": 17196,
+        "correct_text_and_location": 4406,
+        "multi_region_images": 360,
+        "multi_region_single_output": 0,
+        "location_matches": 14184
+      },
+      "hiertext": {
+        "images": 1634,
+        "labels": 167188,
+        "proposals": 78646,
+        "correct_text_and_location": 32667,
+        "multi_region_images": 1633,
+        "multi_region_single_output": 40,
+        "location_matches": 56621
+      },
+      "maptext": {
+        "images": 166,
+        "labels": 4213,
+        "proposals": 9109,
+        "correct_text_and_location": 7,
+        "multi_region_images": 161,
+        "multi_region_single_output": 0,
+        "location_matches": 361
+      }
+    }
+  },
+  "crop_recognition_en": {
+    "matches": 162.0,
+    "total": 800
+  }
+}

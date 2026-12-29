@@ -1,0 +1,52 @@
+{
+  "engine": "OCR Without Neural Nets",
+  "core_lines": 797,
+  "files": {
+    "crop.py": 112,
+    "detect.py": 214,
+    "glyph.py": 27,
+    "ocr.py": 174,
+    "read.py": 156,
+    "train.py": 114
+  },
+  "training": "Rendered fonts and synthetic distortions only",
+  "models": {
+    "extra": {
+      "glyph_classes": 227,
+      "features": 388,
+      "fonts_and_sizes": 17,
+      "training_samples": 77180
+    },
+    "han": {
+      "glyph_classes": 6878,
+      "features": 656,
+      "fonts_and_sizes": 9,
+      "training_samples": 123804
+    },
+    "latin": {
+      "glyph_classes": 78,
+      "features": 388,
+      "fonts_and_sizes": 44,
+      "training_samples": 68640
+    }
+  },
+  "dependencies": [
+    "numpy==2.2.6",
+    "Pillow==12.3.0",
+    "opencv-python-headless==5.0.0.93"
+  ],
+  "platform": "Linux Python 3.12.9",
+  "workers": 36,
+  "windows_smoke": {
+    "python": "3.11",
+    "samples": 36,
+    "identical_predictions": 36
+  },
+  "inputs_sha256": "a7c668ea497843c41c88e8adbe5618afab726c4c8d82538ff90b8d138bd391cf",
+  "image_sha256_checked": 9143,
+  "predictions_sha256": "9fe6a6e9697e7bfcb5e917d0f287b787105070608dc976cffdfe65f5870a1eb4",
+  "public_evaluation_script_sha256": "0e184a264221ccfe83d72c62c65ee0d25061be3a029362a300116bf37ca555e6",
+  "tasks": 35,
+  "leaderboard_snapshot": "066d8b714ad0de8d5fb28e71659f544f98d09e43",
+  "submitted_to_leaderboard": false
+}
