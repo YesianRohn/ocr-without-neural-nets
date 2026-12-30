@@ -84,4 +84,4 @@ python -X utf8 train.py fit
 
 ## Acknowledgments
 
-The browser interface follows [OpenOCR-MLT](https://huggingface.co/spaces/ericleyu/OpenOCR-MLT). This experiment was inspired by Jiayi Weng's [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/). We asked how far the same idea could go on images where the number, location and identity of the characters are all unknown.
+This experiment was inspired by Jiayi Weng's [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/). We asked how far the same idea could go on images where the number, location and identity of the characters are all unknown.
