@@ -86,4 +86,4 @@ python -X utf8 train.py fit
 
 ## 致谢
 
-浏览器界面参考了 [OpenOCR-MLT](https://huggingface.co/spaces/ericleyu/OpenOCR-MLT)。本项目受到翁家翌的 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) 启发。我们想把这个问题放到真实 OCR 场景里，在事先不知道文字数量、位置和内容时，检验传统视觉算法能够达到的效果。
+本项目受到翁家翌的 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) 启发。我们想把这个问题放到真实 OCR 场景里，在事先不知道文字数量、位置和内容时，检验传统视觉算法能够达到的效果。
