@@ -4,6 +4,8 @@
 
 [Try it in your browser](https://huggingface.co/spaces/Yesianrohn/ocr-without-neural-nets) · [Results on all 35 tasks](results/comparison.csv) · [中文说明](README.zh-CN.md)
 
+**December 30, 2026** · Our [technical report](https://arxiv.org/abs/2612.47867) is now on arXiv. [Hugging Face Papers](https://huggingface.co/papers/2612.47867) · [BibTeX](#citation)
+
 How far can OCR go without neural networks? This project detects text, locates individual words or lines, and reads them using classical computer vision, handcrafted features, ridge regression and dynamic programming.
 
 The classifier learns from **269,624 synthetic glyphs** rendered from fonts and augmented in code. Training and inference use no neural networks, gradient descent, dictionaries or language models. The fitted classifiers and glyph templates are included, so you can run the example offline.
@@ -85,3 +87,23 @@ python -X utf8 train.py fit
 ## Acknowledgments
 
 This experiment was inspired by Jiayi Weng's [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/). We asked how far the same idea could go on images where the number, location and identity of the characters are all unknown.
+
+## Citation
+
+If you use this work in your research, please cite our technical report.
+
+```bibtex
+@misc{ye2026ocrneuralnets,
+  title         = {{OCR Without Neural Nets}},
+  author        = {Xingsong Ye and Yanglin Huang and Pinxuan Chen and
+                   Yuanjie Chen and Zhixian Li and Jinzheng Li and
+                   Zhiheng Li and Chenyu Mu and Linnan Zhao and
+                   Haojie Zhang and Chenmin Yu and Weiyao Zhang and
+                   Yunyan Xiao and Conghan Yue and Shijie Li},
+  year          = {2026},
+  eprint        = {2612.47867},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.47867}
+}
+```

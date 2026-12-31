@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the technical report below."
+title: OCR Without Neural Nets
+type: software
+repository-code: https://github.com/YesianRohn/ocr-without-neural-nets
+authors:
+  - given-names: Xingsong
+    family-names: Ye
+  - given-names: Yanglin
+    family-names: Huang
+  - given-names: Pinxuan
+    family-names: Chen
+  - given-names: Yuanjie
+    family-names: Chen
+  - given-names: Zhixian
+    family-names: Li
+  - given-names: Jinzheng
+    family-names: Li
+  - given-names: Zhiheng
+    family-names: Li
+  - given-names: Chenyu
+    family-names: Mu
+  - given-names: Linnan
+    family-names: Zhao
+  - given-names: Haojie
+    family-names: Zhang
+  - given-names: Chenmin
+    family-names: Yu
+  - given-names: Weiyao
+    family-names: Zhang
+  - given-names: Yunyan
+    family-names: Xiao
+  - given-names: Conghan
+    family-names: Yue
+  - given-names: Shijie
+    family-names: Li
+preferred-citation:
+  type: report
+  title: OCR Without Neural Nets
+  authors:
+    - given-names: Xingsong
+      family-names: Ye
+    - given-names: Yanglin
+      family-names: Huang
+    - given-names: Pinxuan
+      family-names: Chen
+    - given-names: Yuanjie
+      family-names: Chen
+    - given-names: Zhixian
+      family-names: Li
+    - given-names: Jinzheng
+      family-names: Li
+    - given-names: Zhiheng
+      family-names: Li
+    - given-names: Chenyu
+      family-names: Mu
+    - given-names: Linnan
+      family-names: Zhao
+    - given-names: Haojie
+      family-names: Zhang
+    - given-names: Chenmin
+      family-names: Yu
+    - given-names: Weiyao
+      family-names: Zhang
+    - given-names: Yunyan
+      family-names: Xiao
+    - given-names: Conghan
+      family-names: Yue
+    - given-names: Shijie
+      family-names: Li
+  year: 2026
+  month: 12
+  number: "arXiv:2612.47867"
+  doi: 10.48550/arXiv.2612.47867
+  url: https://arxiv.org/abs/2612.47867

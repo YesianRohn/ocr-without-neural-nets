@@ -4,6 +4,8 @@
 
 [在线体验](https://huggingface.co/spaces/Yesianrohn/ocr-without-neural-nets) · [35 项任务的比较](results/comparison.csv) · [English](README.md)
 
+**2026 年 12 月 30 日** · [技术报告](https://arxiv.org/abs/2612.47867)已在 arXiv 发布。[Hugging Face Papers](https://huggingface.co/papers/2612.47867) · [BibTeX](#引用)
+
 如果不用神经网络，OCR 能做到什么程度？我们用传统图像处理定位文字，用手工视觉特征和岭回归识别候选字形，再通过动态规划决定怎样切分和读取整行文字。
 
 在 OpenOCRv2-Eval 的 35 项任务中，这套程序有 **16 项**得分高于 Tesseract。三个基准的综合分为 **20.63**，Tesseract 为 **23.50**。其中 ICDAR 2013 的得分为 33.07 对 11.90，英文整页识别为 37.04 对 65.88。
@@ -87,3 +89,23 @@ python -X utf8 train.py fit
 ## 致谢
 
 本项目受到翁家翌的 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) 启发。我们想把这个问题放到真实 OCR 场景里，在事先不知道文字数量、位置和内容时，检验传统视觉算法能够达到的效果。
+
+## 引用
+
+如果本项目对你的研究有帮助，欢迎引用我们的技术报告。
+
+```bibtex
+@misc{ye2026ocrneuralnets,
+  title         = {{OCR Without Neural Nets}},
+  author        = {Xingsong Ye and Yanglin Huang and Pinxuan Chen and
+                   Yuanjie Chen and Zhixian Li and Jinzheng Li and
+                   Zhiheng Li and Chenyu Mu and Linnan Zhao and
+                   Haojie Zhang and Chenmin Yu and Weiyao Zhang and
+                   Yunyan Xiao and Conghan Yue and Shijie Li},
+  year          = {2026},
+  eprint        = {2612.47867},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.47867}
+}
+```
